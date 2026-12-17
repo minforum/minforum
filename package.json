@@ -65,7 +65,7 @@
     "suneditor": "^2.44.12",
     "suneditor-react": "^3.5.0",
     "thinky": "^2.3.9",
-    "unzipper": "^0.12.3",
+    "unzipper": "^0.12.5",
     "validator": "^13.15.22"
   },
   "devDependencies": {
